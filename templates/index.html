@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Breast Cancer Prediction</title>
+    <style>
+        body { font-family: Arial; background-color: #f7f7f7; padding: 30px; }
+        .container { background: white; padding: 20px; width: 400px; margin: auto; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, button { width: 100%; padding: 8px; margin-top: 5px; }
+        button { background-color: #007BFF; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Breast Cancer Prediction</h2>
+        <form action="/predict" method="post">
+            <input type="text" name="radius_mean" placeholder="Radius Mean" required>
+            <input type="text" name="texture_mean" placeholder="Texture Mean" required>
+            <input type="text" name="perimeter_mean" placeholder="Perimeter Mean" required>
+            <!-- Add all other necessary features -->
+            <button type="submit">Predict</button>
+        </form>
+        <h3>{{ prediction_text }}</h3>
+    </div>
+</body>
+</html>
